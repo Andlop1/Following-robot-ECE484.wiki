@@ -8,14 +8,14 @@ The Ultrasonic Sensor Controlled Car is a small robot car that uses an ultrasoni
 Materials:
 The following materials were used in the construction of the Ultrasonic Sensor Controlled Car:
 
-Arduino Uno R3
-Ultrasonic sensor
-Motor driver shield
-DC motors
-Wheels
-Chassis
-Breadboard
-Jumper wires
+* Arduino Uno R3
+* Ultrasonic sensor
+* Motor driver shield
+* DC motors
+* Wheels
+* Chassis
+* Breadboard
+* Jumper wires
 
 Design Process:
 The design process for the Ultrasonic Sensor Controlled Car involved several steps. First, I planned out the basic design of the car, including the placement of the ultrasonic sensor and the motors. Next, I constructed the car chassis and attached the motors and wheels. Once the basic structure was complete, I added the motor driver shield and the breadboard for the Arduino Uno. Finally, I connected the ultrasonic sensor and wrote the code to control the car.
